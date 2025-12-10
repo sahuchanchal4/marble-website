@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AKM Marble</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #dfd4d4;
+            color: #222;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+        }
+        .time-bar {
+            background: #444;
+            color: #fff;
+            padding: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        nav {
+            background: #333;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: url('p-white-chima.jpg') center/cover no-repeat;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px #000;
+        }
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;  
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .contact-box {
+            background: #fff;
+            padding: 20px;
+            width: 320px;
+            margin: auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            border-radius: 8px;
+        }
+        .location-box {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        iframe {
+            border: none;
+            width: 350px;
+            height: 250px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="time-bar">📞 We Are Available All Time</div>
+
+    <header>
+        <h1>AKM Marble</h1>
+        <p>Premium Marble Supplier in Kishangarh</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#location">Location</a>
+    </nav>
+
+    <div class="hero" id="home">
+        P White Chima Marble & Premium Collection
+    </div>
+
+    <section class="section" id="gallery">
+        <h2>Our Marble Gallery</h2>
+        <p>Premium quality P White Chima Marble and other marble varieties.</p>
+
+        <div class="gallery">
+            <img src="img1.jpeg" alt="Marble Slab 1">
+            <img src="img2.jpeg" alt="Marble Slab 2">
+            <img src="img3.jpeg" alt="Marble Slab 3">
+            <img src="img4.jpeg" alt="Marble Slab 4">
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-box">
+            <h3>AKM Marble</h3>
+            <p><strong>Call / WhatsApp:</strong> 9214802573</p>
+            <p><strong>Email:</strong> akmmarble@gmail.com</p>
+        </div>
+    </section>
+
+    <section class="section" id="location">
+        <h2>Our Location</h2>
+        <div class="location-box">
+            <div>
+                <p><strong>Address:</strong></p>
+                <p>2nd Tukda Road, CM Diamond, Near Marble Association,<br>Kishangarh, Ajmer, Rajasthan</p>
+            </div>
+
+            <iframe 
+                src="https://www.google.com/maps?q=Marble+Association+Kishangarh&output=embed" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 AKM Marble | All Rights Reserved
+    </footer>
+</body>
+</html>
